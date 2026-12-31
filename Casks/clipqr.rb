@@ -1,6 +1,6 @@
 cask "clipqr" do
-  version "1.2.1"
-   sha256 "cf06f76a9a087fba22201f532f6089c89a2623891bbb8af00c9f605733e39e81"
+  version "1.2.2"
+   sha256 "053d62034a7010861d23373cfaff6bf835aefb3f1b7d215ec62ebddf9c4f9eed"
 
   url "https://github.com/Phil27-gotchu/clip_qr/releases/download/v#{version}/ClipQR-#{version}-arm64.dmg"
   name "ClipQR"
